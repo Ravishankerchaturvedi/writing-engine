@@ -1,0 +1,19 @@
+{
+  "brief": {
+    "topic": "reliable public knowledge",
+    "audience": "community contributors",
+    "claim": "shared standards let many people improve a resource without one author owning it",
+    "evidence": [
+      {"point": "the foundation describes Wikipedia as a free encyclopedia anyone can edit", "source": "https://wikimediafoundation.org/our-work/wikipedia/"},
+      {"point": "its public movement page explains the role of volunteers and communities", "source": "https://wikimediafoundation.org/what-we-do/"}
+    ],
+    "action": "Make the next improvement easy for another contributor to check"
+  },
+  "voice": {
+    "name": "commons-editor",
+    "tone": "precise, generous and community-minded",
+    "rhythm": "crisp",
+    "preferred_words": ["source", "improve", "community"],
+    "avoid": ["secret", "exclusive"]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "brief": {
+    "topic": "sustainable open-source stewardship",
+    "audience": "maintainers",
+    "claim": "clear governance and funding conversations help useful projects endure",
+    "evidence": [
+      {"point": "the foundation publishes a public mission for the Python community", "source": "https://www.python.org/psf/mission/"},
+      {"point": "its public pages explain membership and sponsorship paths", "source": "https://www.python.org/psf/membership/"}
+    ],
+    "action": "Start with one transparent support path this quarter"
+  },
+  "voice": {
+    "name": "maintainer-note",
+    "tone": "warm, direct and useful",
+    "rhythm": "short",
+    "preferred_words": ["maintain", "public", "useful"],
+    "avoid": ["guaranteed", "revolutionary"]
+  }
+}

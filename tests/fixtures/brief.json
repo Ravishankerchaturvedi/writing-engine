@@ -1,0 +1,9 @@
+{
+  "topic": "public research notes",
+  "audience": "small teams",
+  "claim": "a bounded brief makes writing easier to review",
+  "evidence": [
+    {"point": "each claim has a source", "source": "https://example.org/report"}
+  ],
+  "action": "Review the evidence before publishing"
+}

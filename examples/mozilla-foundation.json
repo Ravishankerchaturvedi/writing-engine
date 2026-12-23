@@ -1,0 +1,19 @@
+{
+  "brief": {
+    "topic": "healthy internet participation",
+    "audience": "digital educators",
+    "claim": "teaching people how the internet works makes participation more confident",
+    "evidence": [
+      {"point": "the foundation describes internet health as a public-interest goal", "source": "https://www.mozillafoundation.org/en/what-we-do/"},
+      {"point": "its public education work connects skills with civic participation", "source": "https://foundation.mozilla.org/en/what-we-do/"}
+    ],
+    "action": "Pair one technical lesson with one real civic question"
+  },
+  "voice": {
+    "name": "curious-teacher",
+    "tone": "optimistic, curious and grounded",
+    "rhythm": "conversational",
+    "preferred_words": ["learn", "participate", "open"],
+    "avoid": ["fear", "perfect"]
+  }
+}
