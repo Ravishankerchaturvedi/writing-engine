@@ -7,8 +7,6 @@
 
 **Turn a bounded research brief and a reusable voice file into a reviewable, source-aware draft.**
 
-Part #11 of the Influence Engine parts series (Make step).
-
 ## Problem
 
 Drafts often lose the connection between a claim, its evidence and the style
